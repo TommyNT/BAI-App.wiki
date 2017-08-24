@@ -4,7 +4,7 @@ Pocket Sampler jest to aplikacja pozwalająca na tworzenie muzyki tzw. live act,
 
 Główne funkcjonalności aplikacji:
 * Tworzenie muzyki za pomocą [padów](https://github.com/TommyNT/BAI-App/wiki/Pad) z określonymi [samplami](https://github.com/TommyNT/BAI-App/wiki/Sampel) muzycznymi,
-* Nagrywanie sekwencji użytkownika oraz:
+* [Nagrywanie](https://github.com/TommyNT/BAI-App/wiki/Nagrywanie-sekwencji-d%C5%BAwi%C4%99kowej) sekwencji użytkownika oraz:
     + zapisanie jej w pamięci użytkownika,
     + przesłanie danej sekwencji do bazy danych użytkownika,
     + odtwarzanie nagranej sekwencji.
