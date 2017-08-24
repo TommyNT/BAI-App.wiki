@@ -1,0 +1,11 @@
+### Witamy w Pocket Sampler Wiki!
+
+Pocket Sampler jest to aplikacja pozwalająca na tworzenie muzyki tzw. live act, za pomocą wcześniej już wgranych i przypisanych do danego pada sampli muzycznych.
+
+Główne funkcjonalności aplikacji:
+* Tworzenie muzyki za pomocą padów z określonymi samplami muzycznymi,
+* Nagrywanie sekwencji użytkownika oraz:
+    + zapisanie jej w pamięci użytkownika,
+    + przesłanie danej sekwencji do bazy danych użytkownika,
+    + odtwarzanie nagranej sekwencji.
+* Komponowana muzyka oparta jest na technologii dźwięku o niskim opóźnieniu (low latency audio)
