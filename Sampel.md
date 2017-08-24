@@ -1,0 +1,1 @@
+Sampel muzyczny jest to fragment uprzednio nagranego utworu muzycznego. Sampel ma najczęściej postać dowolnego pliku muzycznego, najczęściej w formacie .mp3, .wav, .ogg.
