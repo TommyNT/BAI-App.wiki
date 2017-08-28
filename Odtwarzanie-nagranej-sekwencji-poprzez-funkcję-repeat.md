@@ -1,0 +1,1 @@
+Aby odtworzyć nagraną sekwencję, należy nacisnąć przycisk "REPEAT" znajdujący się obok przycisku "STOP".
