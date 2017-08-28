@@ -7,5 +7,5 @@ Główne funkcjonalności aplikacji:
 * [Nagrywanie](https://github.com/TommyNT/BAI-App/wiki/Nagrywanie-sekwencji-d%C5%BAwi%C4%99kowej) sekwencji użytkownika oraz:
     + zapisanie jej w pamięci użytkownika,
     + przesłanie danej sekwencji do bazy danych użytkownika,
-    + odtwarzanie nagranej sekwencji.
+    + [odtwarzanie](https://github.com/TommyNT/BAI-App/wiki/Odtwarzanie-nagranej-sekwencji-poprzez-funkcję-repeat) nagranej sekwencji.
 * Komponowana muzyka oparta jest na technologii dźwięku o niskim opóźnieniu (low latency audio)
