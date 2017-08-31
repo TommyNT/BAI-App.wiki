@@ -1,0 +1,1 @@
+Aby przesłać nagraną sekwencję do bazy danych, po zakończeniu nagrania należy nacisnąć przycisk "SHARE", znajdujący się obok przycisku "REPEAT".
